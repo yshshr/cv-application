@@ -29,6 +29,7 @@ export function GeneralInformation(){
   }
 
   const editHandler=(e)=>{
+    e.preventDefault();
     setFormStatus(0);
   }
 
