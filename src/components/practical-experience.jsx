@@ -77,9 +77,9 @@ export function PracticalExperience(){
   }
 
   return (
-    <fieldset>
+    <fieldset class='prac-exp'>
       <legend>实践经验</legend>
-      <button onClick={addHandler}>添加</button>
+      <button class='add-btn' onClick={addHandler}>添加</button>
       {pracExps.map(pracExp=>{
         if(editedPracExpIds.includes(pracExp.id)){
           return (
@@ -90,7 +90,7 @@ export function PracticalExperience(){
                 <li>主要工作职责: {pracExp.mainResponsibilities}</li>
                 <li>工作起止日期: {pracExp.dateFromAndUntil}</li>
               </ul>  
-              <button onClick={editHandler}>编辑</button>            
+              <button class='edit-btn' onClick={editHandler}>编辑</button>            
             </div>
           )
         }else{
@@ -98,15 +98,17 @@ export function PracticalExperience(){
             <div data-id={pracExp.id} key={pracExp.id}>
               <Input labelName='公司名称' type='text' value={pracExp.companyName} inputHandler={inputHandler(pracExp.id,'companyName')}/>
               <Input labelName='职位名称' type='text' value={pracExp.positionTitle} inputHandler={inputHandler(pracExp.id,'positionTitle')}/>
-              <label>*主要工作职责
-                <textarea rows='12' cols='60' onChange={inputHandler(pracExp.id,'mainResponsibilities')} value={pracExp.mainResponsibilities} required></textarea>
+              <label>
+                <span class='required-input'>* </span>
+                主要工作职责
+                <textarea rows='8' cols='60' onChange={inputHandler(pracExp.id,'mainResponsibilities')} value={pracExp.mainResponsibilities} required></textarea>
               </label>
-              <label>工作起止日期
-                <input type='date' value={pracExp.dateFromAndUntil.split('~')[0]} onChange={dateHandler(pracExp.id)} required />~
+              <label><span class='required-input'>* </span>工作起止日期
+                <input type='date' value={pracExp.dateFromAndUntil.split('~')[0]} onChange={dateHandler(pracExp.id)} required /> ~
                 <input type='date' value={pracExp.dateFromAndUntil.split('~')[1]} onChange={dateHandler(pracExp.id)} required />
               </label>
-              <button onClick={saveHandler}>保存</button>
-              <button onClick={deleteHandler}>删除</button>
+              <button class='save-btn' onClick={saveHandler}>保存</button>
+              <button class='del-btn' onClick={deleteHandler}>删除</button>
             </div>
           )
         }
@@ -118,7 +120,8 @@ export function PracticalExperience(){
 function Input({labelName,type,value,inputHandler}){
   return (
     <label>
-      {'*'+labelName}
+      <span class='required-input'>* </span>
+      {labelName}
         <input type={type} value={value} onChange={inputHandler} required>
   </input>
     </label>

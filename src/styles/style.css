@@ -1,0 +1,109 @@
+#root{
+--cv-grey: rgb(211,211,211,20%);
+font-family: Baskerville, Georgia, "Liberation Serif", "Kaiti SC", STKaiti, "AR PL UKai CN", "AR PL UKai HK", "AR PL UKai TW", "AR PL UKai TW MBE", "AR PL KaitiM GB", KaiTi, KaiTi_GB2312, DFKai-SB, "TW\-Kai", serif;
+font-size: 1.2em;
+}
+
+
+#root > form{
+  margin: 20px auto;
+  width:900px;
+  display: flex;
+  flex-direction: column;
+  border:3px dotted black;
+}
+
+button,
+input,
+textarea {
+  font-family: inherit;
+  font-size: 100%;
+  padding: 4px 8px;
+  margin-left: 4px;
+}
+
+h1{
+  width: 95%;
+  align-self: center;
+  text-align: center;
+}
+
+fieldset{
+  width: 95%;
+  margin: 10px auto;
+  display: flex;
+  gap: 6px;
+}
+
+.gen-info{
+  flex-wrap: wrap;
+}
+
+.prac-exp,.edu-exp{
+  flex-direction: column;
+  > div{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    align-items: center;
+    margin: 24px;
+    padding-top: 8px;
+    border-top: 2px solid lightblue;
+  }
+}
+
+fieldset,form{
+  box-sizing: border-box;
+}
+
+.required-input{
+  color: red;;
+}
+
+button{
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  box-shadow: 1px 2px 2px rgb(0, 0, 0,50%);
+}
+
+button:hover{
+  opacity: 0.5;
+}
+
+.save-btn{
+  background-color: green;
+  color: white;
+}
+
+.edit-btn{
+  background-color: var(--cv-grey);
+  color: black;
+  align-self: start;
+}
+
+.del-btn{
+  background-color: rgb(214, 48, 48);
+  color: white;
+}
+
+.add-btn{
+  background-color: var(--cv-grey);
+  color: black;
+  align-self: start;
+}
+
+ul{
+  list-style-type: none;
+  padding: 6px;
+  flex:1;
+}
+
+legend,h1{
+  background-color: skyblue;
+}
+
+legend{
+  padding: 2px 24px;
+  font-weight: bold;
+}
