@@ -46,7 +46,7 @@ fieldset{
     flex-wrap: wrap;
     gap: 8px;
     align-items: center;
-    margin: 24px;
+    margin: 6px 24px;
     padding-top: 8px;
     border-top: 2px solid lightblue;
   }
@@ -96,6 +96,7 @@ button:hover{
 ul{
   list-style-type: none;
   padding: 6px;
+  margin: 2px;
   flex:1;
 }
 

@@ -59,9 +59,9 @@ export function EducationalExperience(){
   }
 
   return (
-    <fieldset class='edu-exp'>
+    <fieldset className='edu-exp'>
       <legend>教育经历</legend>
-      <button class='add-btn' onClick={addHandler}>添加</button>
+      <button className='add-btn' onClick={addHandler}>添加</button>
       {eduExps.map(eduExp=>{
         if(editedEduExpIds.includes(eduExp.id)){
           return (
@@ -71,7 +71,7 @@ export function EducationalExperience(){
                 <li>专业名称: {eduExp.titleOfStudy}</li>
                 <li>就读日期: {eduExp.dateOfStudy}</li>
               </ul>
-              <button class='edit-btn' onClick={editHandler}>编辑</button>
+              <button className='edit-btn' onClick={editHandler}>编辑</button>
             </div>
           )
         }else{
@@ -80,8 +80,8 @@ export function EducationalExperience(){
               <Input labelName='学校名称' type='text' value={eduExp.schoolName} inputHandler={inputHandler(eduExp.id,'schoolName')} />
               <Input labelName='专业名称' type='text' value={eduExp.titleOfStudy} inputHandler={inputHandler(eduExp.id,'titleOfStudy')} />
               <Input labelName='就读日期' type='date' value={eduExp.dateOfStudy} inputHandler={inputHandler(eduExp.id,'dateOfStudy')} />
-              <button class='save-btn' onClick={saveHandler}>保存</button>
-              <button class='del-btn' onClick={deleteHandler}>删除</button>
+              <button className='save-btn' onClick={saveHandler}>保存</button>
+              <button className='del-btn' onClick={deleteHandler}>删除</button>
             </div>
           )
         }
@@ -94,7 +94,7 @@ export function EducationalExperience(){
 function Input({labelName,type,value,inputHandler}){
   return (
     <label>
-      <span class='required-input'>* </span>
+      <span className='required-input'>* </span>
       {labelName}
         <input type={type} value={value} onChange={inputHandler} required>
   </input>
