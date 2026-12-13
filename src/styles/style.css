@@ -110,6 +110,10 @@ legend{
 }
 
 @media (max-width: 1000px){
+  #root{
+    font-size: 1em;
+  }
+
   #root > form{
   margin: 2px auto;
   width:auto;
