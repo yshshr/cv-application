@@ -108,3 +108,37 @@ legend{
   padding: 2px 24px;
   font-weight: bold;
 }
+
+@media (max-width: 1000px){
+  #root > form{
+  margin: 2px auto;
+  width:auto;
+  display: flex;
+  flex-direction: column;
+  border:2px dotted black;
+}
+
+fieldset{
+  width: 95%;
+  margin: 4px auto;
+  display: flex;
+  gap: 4px;
+}
+
+.prac-exp,.edu-exp{
+  flex-direction: column;
+  > div{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px;
+    align-items: center;
+    margin: 2px 4px;
+    padding-top: 6px;
+    border-top: 2px solid lightblue;
+    }
+  }
+
+  textarea{
+    width: 90%;
+  }
+}
